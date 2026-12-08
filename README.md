@@ -60,9 +60,6 @@ YOLOv8 output images
 
 Screenshot of the final result
 
-GitHub Reference
-https://github.com/ultralytics/ultralytics
-
 ## Platform: Anaconda + Jupyter Notebook only.
 
 ## Program
